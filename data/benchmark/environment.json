@@ -1,0 +1,12 @@
+{
+  "message": "m17996246",
+  "course": "CS6058",
+  "engine": "python",
+  "os": "macOS-14.6.1-x86_64-i386-64bit-Mach-O",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "crypto": "Python standard library hashlib.sha256",
+  "clock": "time.perf_counter; search wall seconds",
+  "started_utc": "2026-11-28T00:25:01Z",
+  "solution_format": "difficulty:counter; counter starts at 0 for each row",
+  "execution": "sequential; one search at a time"
+}
